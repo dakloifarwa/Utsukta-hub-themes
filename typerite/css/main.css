@@ -60,12 +60,12 @@
  *
  * ------------------------------------------------------------------- */
 html {
-    font-size : 10px;
+    font-size : 9px;
 }
 
 @media screen and (max-width: 400px) {
     html {
-        font-size : 9.210526315789474px;
+        font-size : 8px;
     }
 }
 
@@ -98,14 +98,14 @@ body.ss-bg-white {
  * ## links
  * ------------------------------------------------------------------- */
 a {
-    color      : #33998a;
+    color      : #338838;
     transition : all 0.3s ease-in-out;
 }
 
 a:hover,
 a:focus,
 a:active {
-    color : #7ab87f;
+    color : #63b868;
 }
 
 a:hover,
@@ -3047,7 +3047,7 @@ body.search-is-visible {
     color               : rgba(255, 255, 255, 0.5);
     transition          : all .3s;
     background-image    : url(../images/icons/icon-arrow-up.svg);
-    background-color    : #000000;
+    background-color    : #555555;
     background-repeat   : no-repeat;
     background-position : center center;
     background-size     : 7px 14px;
@@ -3646,7 +3646,7 @@ body.search-is-visible {
     text-transform      : uppercase;
     color               : rgba(255, 255, 255, 0.5);
     transition          : all .3s;
-    background-color    : #000000;
+    background-color    : #555555;
     background-repeat   : no-repeat;
     background-position : center center;
     background-size     : 7px 14px;
