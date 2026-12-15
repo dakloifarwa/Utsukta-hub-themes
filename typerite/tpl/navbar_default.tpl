@@ -4,8 +4,8 @@
 
 	<div class="header__top">
 		<div class="header__logo">
-			<a class="site-logo" href="/">
-				{{$banner}}
+			<a class="site-logo" href="/channel/{{$name}}">
+				{{$name}}
 			</a>
 		</div>
 	</div>
