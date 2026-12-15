@@ -132,7 +132,7 @@
 						order: 9,
 						isButton: true,
 						tagName: 'a',
-						html: '<i class="bi bi-arrow-90deg-right text-white" style="padding: 1.7rem; font-size: 1rem"></i>',
+						html: '<i class="bi bi-share text-white" style="padding: 1.7rem; font-size: 1rem"></i>',
 						onInit: (el, pswp) => {
 							el.setAttribute('target', '_blank');
 							el.setAttribute('class', 'pswp__button');
