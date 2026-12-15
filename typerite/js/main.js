@@ -1104,7 +1104,7 @@ function updateRelativeTime(selector) {
 
 		// Format the relative time and set it as the element's text
 		const formattedTime = rtf.format(diffInSeconds > 0 ? value : -value, unit);
-		element.textContent = formattedTime;
+		element.textContent = new Intl.DateTimeFormat().format(timestamp);
 	});
 
 	// Avoid duplicate timeout registrations for the same selector
@@ -1812,7 +1812,7 @@ function doreply(parent, ident, owner, hint) {
 
 	if (submitBtn) {
 		const btnText = submitBtn.innerHTML.replace(/<[^>]*>/g, '').trim();
-		submitBtn.innerHTML = '<i class="bi bi-arrow-90deg-left"></i> ' + btnText;
+		submitBtn.innerHTML = '<i class="bi bi-reply"></i> ' + btnText;
 	}
 
 	// Prepare the quote logic
