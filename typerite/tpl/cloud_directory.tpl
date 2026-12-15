@@ -206,7 +206,7 @@
 							<a id="cloud-tool-share-btn-{{$item.attach_id}}" class="dropdown-item cloud-tool-share-btn"
 								href="/rpost?attachment=[attachment]{{$item.resource}},{{$item.revision}}[/attachment]"
 								data-id="{{$item.attach_id}}"><i
-									class="bi bi-arrow-90deg-right generic-icons-nav"></i>{{$post_label}}</a>
+									class="bi bi-share generic-icons-nav"></i>{{$post_label}}</a>
 							{{/if}}
 							<a download="{{$item.name}}" id="cloud-tool-download-btn-{{$item.attach_id}}"
 								class="dropdown-item cloud-tool-download-btn" href="/attach/{{$item.resource}}"
