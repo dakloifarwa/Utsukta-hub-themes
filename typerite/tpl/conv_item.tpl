@@ -129,7 +129,7 @@
 						{{/if}}
 						{{if $item.reply_to}}
 						<a type="button" title="{{$item.reply_to.0}}" class="link-secondary" onclick="doreply({{$item.parent}}, {{$item.id}}, '{{$item.author_id}}', '{{$item.reply_to.2}}: {{$item.name|escape:javascript}}');">
-							<i class="bi bi-arrow-90deg-left generic-icons" ></i>
+							<i class="bi bi-reply generic-icons" ></i>
 						</a>
 						{{/if}}
 						<div class="">
